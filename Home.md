@@ -1,0 +1,1 @@
+This wiki is a scratch space where I plan out the ideas for projects that I am working on. More quantitative aspects of it are kept in the `/scratch` folder of this project, which keeps a number of jupyter notebooks for me to work through.
